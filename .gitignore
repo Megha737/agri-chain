@@ -1,0 +1,39 @@
+# ==========================================
+# 1. Backend Rules (Django & Python)
+# ==========================================
+**/venv/
+**/env/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.sqlite3
+**/db.sqlite3
+**/media/
+**/staticfiles/
+
+# ==========================================
+# 2. Frontend Rules (Next.js & React)
+# ==========================================
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/dist/
+
+# ==========================================
+# 3. Security, Keys & Environment Variables
+# ==========================================
+**/.env
+**/.env*.local
+**/*.pem
+**/*.key
+**/*.cert
+
+# ==========================================
+# 4. OS & IDE System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
